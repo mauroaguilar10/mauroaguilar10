@@ -1,8 +1,8 @@
 # Mauro Aguilar
 
-Desarrollador web full stack en TypeScript. Estudio Ingeniería en Sistemas de Información en la UNViMe (Villa Mercedes, San Luis, Argentina) y desarrollo productos reales para negocios: sitios rápidos y accesibles, y aplicaciones con backend propio.
+Desarrollador web full stack en. Estudio Ingeniería en Sistemas de Información en la UNViMe (Villa Mercedes, San Luis, Argentina) y desarrollo productos reales para negocios: sitios rápidos y accesibles, y aplicaciones con backend propio.
 
-*Full stack web developer (TypeScript). I build fast, accessible websites and web apps with their own backend. Available for freelance work.*
+*Full stack web developer. I build fast, accessible websites and web apps with their own backend. Available for freelance work.*
 
 🌐 [ptfmauroaglr.pages.dev](https://ptfmauroaglr.pages.dev) · 📍 Villa Mercedes, San Luis, Argentina
 
@@ -21,12 +21,6 @@ Diseño multi-tenant, módulos desacoplados por eventos (outbox) y autenticació
 **Backend:** Node.js, Fastify, PostgreSQL, MySQL, SQLite, Drizzle ORM
 **Testing:** Vitest, JUnit, Mockito
 **Herramientas:** Git, GitHub Actions, Docker, Cloudflare Pages
-
-## Cómo trabajo
-
-- Mobile first y accesible desde el primer commit.
-- Cada cambio en su rama, con pull request y CI en verde.
-- Código tipado, testeable y documentado para que otro lo pueda mantener.
 
 ## Contacto
 
